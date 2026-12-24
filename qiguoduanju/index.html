@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>七果短剧在线观看_免费高清短剧平台_热门短剧全集推荐</title>
+<meta name="description" content="七果短剧在线观看提供热门短剧免费高清播放，覆盖甜宠、逆袭、悬疑、家庭等题材，支持分类筛选与合集追剧，随时随地畅享精彩短剧。">
+<meta name="keywords" content="七果短剧在线观看,免费短剧,高清短剧,短剧全集">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-dark:#3f27c9;
+  --accent:#ff6b8a;
+  --ink:#1b1a2e;
+  --ink-soft:#4d4c66;
+  --line:#e6e4f5;
+  --bg:#f6f5ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(73,55,180,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:.85rem;font-weight:800;
+}
+nav.primary ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;font-size:.95rem;font-weight:600}
+nav.primary a{color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav.primary a:hover,nav.primary a:focus{color:var(--brand);border-color:var(--brand)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#efeaff 0%,#ffffff 55%,#ffeef3 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;
+  background:radial-gradient(circle,rgba(91,61,245,.20),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.6rem}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;padding:.3rem .85rem;border-radius:999px;letter-spacing:.5px;
+}
+h1{margin:.9rem 0 .8rem;font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.25;letter-spacing:-.5px}
+h1 span{background:linear-gradient(90deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--ink-soft);font-size:1rem;margin:0 0 1.4rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.72rem 1.5rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(91,61,245,.30)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats strong{display:block;font-size:1.3rem;color:var(--brand-dark)}
+.hero-stats small{color:var(--ink-soft);font-size:.82rem}
+.hero-card{
+  background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:1rem;position:relative;
+}
+.hero-card img{border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{padding:.9rem .4rem .2rem;font-size:.92rem;color:var(--ink-soft)}
+.hero-card .tag{
+  position:absolute;left:1.8rem;top:1.8rem;background:rgba(27,26,46,.72);color:#fff;
+  font-size:.78rem;padding:.25rem .7rem;border-radius:999px;font-weight:600;letter-spacing:.5px;
+}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:64ch;margin-bottom:2rem}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.2rem 0 .6rem;line-height:1.35}
+h2::before{content:"";display:inline-block;width:8px;height:22px;border-radius:4px;background:linear-gradient(180deg,var(--brand),var(--accent));margin-right:.6rem;vertical-align:-3px}
+h3{font-size:1.08rem;margin:.2rem 0 .5rem}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.45rem 1.05rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(91,61,245,.28)}
+.search-box{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 240px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(91,61,245,.14)}
+.search-hint{font-size:.84rem;color:var(--ink-soft);margin:.2rem 0 1.2rem;min-height:1.2em}
+
+/* grid of cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 16px rgba(73,55,180,.08);
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(73,55,180,.18);border-color:#cfc7ff}
+.card figure{margin:0;position:relative}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover figure img{transform:scale(1.05)}
+.card .badge{
+  position:absolute;left:.8rem;top:.8rem;background:var(--accent);color:#fff;font-size:.75rem;
+  font-weight:700;padding:.2rem .6rem;border-radius:6px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.9rem}
+.card-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--brand-dark);font-weight:600;margin-top:auto}
+.card-meta span{background:#f1eefe;padding:.15rem .55rem;border-radius:6px}
+.like-row{display:flex;align-items:center;justify-content:space-between;margin-top:.6rem;border-top:1px dashed var(--line);padding-top:.7rem}
+.like-btn,.fav-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:#ffeef2;border-color:var(--accent);color:#d63a63}
+.fav-btn.saved{background:#efeaff;border-color:var(--brand);color:var(--brand-dark)}
+
+/* feature list */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line);
+  box-shadow:0 4px 14px rgba(73,55,180,.06);transition:transform .2s,border-color .2s;
+}
+.feature:hover{transform:translateY(-4px);border-color:#cfc7ff}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:linear-gradient(135deg,#efeaff,#ffe6ee);margin-bottom:.8rem;
+}
+.feature p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split ul{padding-left:1.2rem;color:var(--ink-soft);margin:.6rem 0 0}
+.split li{margin-bottom:.5rem}
+blockquote{
+  margin:1.4rem 0 0;padding:1rem 1.2rem;border-left:4px solid var(--brand);
+  background:#fff;border-radius:0 12px 12px 0;color:var(--ink-soft);font-size:.93rem;
+}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:860px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 1.2rem;transition:border-color .2s}
+details[open]{border-color:#cfc7ff;box-shadow:0 6px 18px rgba(73,55,180,.08)}
+summary{
+  list-style:none;cursor:pointer;padding:1rem 0;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--brand);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 1.1rem;color:var(--ink-soft);font-size:.92rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(91,61,245,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* footer */
+footer.site{background:#1b1a2e;color:#c9c6e4;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;margin:0 0 .8rem;font-size:.98rem}
+footer p{font-size:.88rem;margin:.3rem 0;color:#a9a6c9}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.45rem;font-size:.88rem}
+footer a{color:#c9c6e4;transition:color .2s}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;text-align:center;font-size:.82rem;color:#8d8ab0}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.4rem 0 2.8rem}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.primary{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4%;display:none;box-shadow:0 12px 24px rgba(73,55,180,.12)}
+  nav.primary.open{display:block}
+  nav.primary ul{flex-direction:column;gap:.2rem}
+  nav.primary a{display:block;padding:.65rem 0}
+  section{padding:2.4rem 0}
+  .hero-stats{gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="七果短剧在线观看 首页">
+      <span class="mark">七</span>七果短剧在线观看
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot">热播推荐</a></li>
+        <li><a href="#types">题材分类</a></li>
+        <li><a href="#why">平台亮点</a></li>
+        <li><a href="#about">关于七果</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">免费短剧 · 高清全集 · 每日更新</span>
+        <h1>七果短剧在线观看，<span>一键畅追热门短剧</span></h1>
+        <p class="lead">七果短剧在线观看汇聚甜宠、逆袭、悬疑、家庭与古装等热门题材，支持免费高清播放、分类筛选与合集追剧。打开浏览器即可进入剧情，随时随地享受每一集的高能反转。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">立即观看热播</a>
+          <a class="btn btn-ghost" href="#types">按题材找剧</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12000+</strong><small>收录短剧集数</small></div>
+          <div><strong>3600+</strong><small>精选短剧剧集</small></div>
+          <div><strong>每日</strong><small>更新热播内容</small></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <span class="tag">本周热播</span>
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="七果短剧在线观看热播短剧《星河心动》剧照，男女主角在城市夜色中相遇" loading="lazy">
+        <figcaption>《星河心动》——都市甜宠短剧，七果短剧在线观看人气榜首。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="hot">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>热播短剧推荐</h2>
+        <p>按实时热度整理的短剧片单，涵盖甜宠、逆袭与悬疑等方向。点击分类筛选或输入关键词，快速找到想看的内容。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索剧名、题材或关键词，例如：甜宠、逆袭" aria-label="搜索短剧">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="search-hint" id="searchHint">当前展示全部热播短剧，共 6 部。</p>
+
+      <div class="filters" id="filters" role="tablist" aria-label="短剧题材筛选">
+        <button class="chip active" data-type="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-type="甜宠" role="tab" aria-selected="false">甜宠</button>
+        <button class="chip" data-type="逆袭" role="tab" aria-selected="false">逆袭</button>
+        <button class="chip" data-type="悬疑" role="tab" aria-selected="false">悬疑</button>
+        <button class="chip" data-type="古装" role="tab" aria-selected="false">古装</button>
+        <button class="chip" data-type="家庭" role="tab" aria-selected="false">家庭</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-type="甜宠" data-keyword="星河心动 都市 甜宠 恋爱">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=70" alt="短剧《星河心动》都市甜宠剧情照，主角在黄昏街头牵手" loading="lazy">
+            <span class="badge">甜宠</span>
+          </figure>
+          <div class="card-body">
+            <h3>星河心动</h3>
+            <p>设计师与投行新贵在一场误会后被迫同住，从针锋相对到彼此守护，48 集完结合集。</p>
+            <div class="card-meta"><span>都市</span><span>全集</span><span>2026</span></div>
+            <div class="like-row">
+              <button class="like-btn" type="button">♡ 点赞 <b>1286</b></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="逆袭" data-keyword="重返十八岁 逆袭 成长 校园">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=70" alt="短剧《重返十八岁》校园逆袭题材剧照，教室里的年轻学生" loading="lazy">
+            <span class="badge">逆袭</span>
+          </figure>
+          <div class="card-body">
+            <h3>重返十八岁</h3>
+            <p>中年失意的他重回高三，用经验改写人生轨迹，校园励志与家庭牵绊交织的成长故事。</p>
+            <div class="card-meta"><span>校园</span><span>60 集</span><span>2026</span></div>
+            <div class="like-row">
+              <button class="like-btn" type="button">♡ 点赞 <b>943</b></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="悬疑" data-keyword="夜幕来信 悬疑 推理 都市">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=800&q=70" alt="悬疑短剧《夜幕来信》剧照，夜色中的城市街角与路灯" loading="lazy">
+            <span class="badge">悬疑</span>
+          </figure>
+          <div class="card-body">
+            <h3>夜幕来信</h3>
+            <p>每晚零点都会收到一封匿名信，信中预言第二天发生的事，女主由此卷入十年前的旧案。</p>
+            <div class="card-meta"><span>悬疑</span><span>36 集</span><span>2026</span></div>
+            <div class="like-row">
+              <button class="like-btn" type="button">♡ 点赞 <b>1572</b></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="古装" data-keyword="长街月 古装 权谋 情感">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1531230689008-4c0f9d5c0f36?auto=format&fit=crop&w=800&q=70" alt="古装短剧《长街月》剧照，古建筑屋檐与月色氛围" loading="lazy">
+            <span class="badge">古装</span>
+          </figure>
+          <div class="card-body">
+            <h3>长街月</h3>
+            <p>少女医官入京寻亲，卷入朝堂权谋，与冷面将军从相互试探到并肩而立。</p>
+            <div class="card-meta"><span>古装</span><span>54 集</span><span>2026</span></div>
+            <div class="like-row">
+              <button class="like-btn" type="button">♡ 点赞 <b>1108</b></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="家庭" data-keyword="老屋的温度 家庭 亲情 现实">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=70" alt="家庭题材短剧《老屋的温度》剧照，温馨的客厅与窗边光影" loading="lazy">
+            <span class="badge">家庭</span>
+          </figure>
+          <div class="card-body">
+            <h3>老屋的温度</h3>
+            <p>三兄妹因老屋拆迁重聚，旧账与牵挂一并翻开，一碗热汤化解多年隔阂。</p>
+            <div class="card-meta"><span>现实</span><span>42 集</span><span>2026</span></div>
+            <div class="like-row">
+              <button class="like-btn" type="button">♡ 点赞 <b>761</b></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="甜宠" data-keyword="温柔合约 甜宠 职场 契约">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=70" alt="甜宠职场短剧《温柔合约》剧照，办公室里的两人对话场景" loading="lazy">
+            <span class="badge">甜宠</span>
+          </figure>
+          <div class="card-body">
+            <h3>温柔合约</h3>
+            <p>为了应付家宴，她与上司签下一纸合约，假扮情侣的日常里，真心悄悄越界。</p>
+            <div class="card-meta"><span>职场</span><span>50 集</span><span>2026</span></div>
+            <div class="like-row">
+              <button class="like-btn" type="button">♡ 点赞 <b>1335</b></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="types">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>题材分类与观看场景</h2>
+        <p>七果短剧在线观看按题材与节奏做了清晰归类，通勤路上十分钟，也能看完一个完整的小高潮。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico">💗</div>
+          <h3>甜宠恋爱</h3>
+          <p>节奏轻快、情绪明亮，适合通勤与睡前放松。每一集都保留心动细节，剧情不拖沓。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🚀</div>
+          <h3>逆袭成长</h3>
+          <p>从低谷到高光的转折密集，主角凭本事翻盘，带来看得见的爽感与情绪释放。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🔍</div>
+          <h3>悬疑推理</h3>
+          <p>线索层层埋设，结局出人意料。适合喜欢动脑的观众，一集一个小钩子。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🏮</div>
+          <h3>古装权谋</h3>
+          <p>服化道精致，人物关系复杂，在短篇幅里铺开一段完整的情感与权谋线。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🏠</div>
+          <h3>家庭现实</h3>
+          <p>聚焦代际沟通与生活细节，情感真实克制，适合与家人一起观看。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">📱</div>
+          <h3>竖屏优化</h3>
+          <p>播放器适配手机竖屏，切换剧集、倍速与清晰度调节都可单手完成。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap split">
+      <div>
+        <h2>为什么选择七果短剧在线观看</h2>
+        <p>七果短剧在线观看把「找剧快、看得顺、体验稳」放在第一位。页面采用轻量加载策略，图片按需渲染，即使在信号一般的环境下也能顺畅进入播放页。</p>
+        <ul>
+          <li><strong>免费高清：</strong>主流题材短剧无需注册即可预览，清晰度可随网络自动切换。</li>
+          <li><strong>合集连播：</strong>剧集按顺序自动续播，中途退出后可从历史记录继续。</li>
+          <li><strong>分类检索：</strong>支持题材、年份与关键词组合查找，快速定位想看的类型。</li>
+          <li><strong>更新及时：</strong>热门新剧每日上架，追剧不必反复搜索。</li>
+        </ul>
+        <blockquote>如果你习惯在碎片时间看一段完整的剧情，七果短剧在线观看的短集数结构会更贴合节奏：开场即入戏，结尾留钩子。</blockquote>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=900&q=70" alt="七果短剧在线观看移动端播放场景，观众手持手机观看短剧" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于七果短剧在线观看</h2>
+        <p>七果短剧在线观看希望把短剧的观看门槛降到最低：打开网页、选择题材、开始播放，三步之内进入剧情。平台内容以正向情绪与完整叙事为主，拒绝低质堆砌。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico">🎬</div>
+          <h3>内容标准</h3>
+          <p>每部上架短剧都需具备完整故事线与清晰人物动机，避免只为反转而反转的空洞剧情。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">⚡</div>
+          <h3>技术体验</h3>
+          <p>页面使用响应式布局与弹性图片，移动端、平板与桌面端都能获得清晰的浏览体验。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🤝</div>
+          <h3>用户反馈</h3>
+          <p>欢迎通过下方入口提交想看题材与体验建议，平台会据此调整推荐排序与更新方向。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于七果短剧在线观看的使用方式，这里整理了观众最常提出的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>七果短剧在线观看需要注册账号吗？</summary>
+          <p>浏览剧集与预览热门内容不需要注册，收藏与播放历史等个性化功能可在登录后同步。</p>
+        </details>
+        <details>
+          <summary>短剧多久更新一次？</summary>
+          <p>热门新剧通常每日更新，完整剧集上线后会在列表页标注「全集」，方便一次看完。</p>
+        </details>
+        <details>
+          <summary>可以在手机上直接观看吗？</summary>
+          <p>页面已针对移动端优化，播放器支持竖屏与横屏切换，也支持倍速播放与清晰度选择。</p>
+        </details>
+        <details>
+          <summary>如何找到我感兴趣的题材？</summary>
+          <p>在热播推荐区使用分类筛选或搜索框输入关键词，即可快速过滤出甜宠、逆袭、悬疑等对应内容。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>七果短剧在线观看</h4>
+        <p>免费高清短剧聚合页面，覆盖甜宠、逆袭、悬疑、古装与家庭等题材，提供分类筛选与合集追剧体验。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#hot">热播推荐</a></li>
+          <li><a href="#types">题材分类</a></li>
+          <li><a href="#why">平台亮点</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>分享与反馈</h4>
+        <ul>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+          <li><a href="#hot">查看今日热播</a></li>
+          <li><a href="#about">了解内容标准</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      © 2026 七果短剧在线观看 · 内容仅供参考，剧集信息以页面展示为准
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 筛选与搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var currentType = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = (currentType === 'all') || card.dataset.type === currentType;
+      var text = (card.dataset.keyword + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent).toLowerCase();
+      var queryOk = !currentQuery || text.indexOf(currentQuery) > -1;
+      var show = typeOk && queryOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var parts = [];
+    if(currentType !== 'all') parts.push('题材「' + currentType + '」');
+    if(currentQuery) parts.push('关键词「' + currentQuery + '」');
+    searchHint.textContent = parts.length
+      ? '已按' + parts.join(' + ') + '筛选，共 ' + visible + ' 部短剧。'
+      : '当前展示全部热播短剧，共 ' + visible + ' 部。';
+    if(visible === 0){
+      searchHint.textContent = '没有找到匹配的短剧，试试「甜宠」「逆袭」「悬疑」等关键词。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentType = chip.dataset.type;
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentQuery){ showToast('已开始搜索：' + searchInput.value.trim()); }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('input', function(){
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var num = parseInt(b.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        b.textContent = num - 1;
+        btn.innerHTML = '♡ 点赞 <b>' + (num - 1) + '</b>';
+      } else {
+        btn.classList.add('liked');
+        btn.innerHTML = '♥ 已赞 <b>' + (num + 1) + '</b>';
+        showToast('感谢点赞，已加入你的喜爱列表');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '收藏';
+      showToast(saved ? '已收藏该短剧，稍后可在我的列表查看' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给朋友吧');
+      }).catch(function(){
+        showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "七果短剧在线观看",
+  "url": "https://www.qiguoduanju.example/",
+  "description": "七果短剧在线观看提供热门短剧免费高清播放，涵盖甜宠、逆袭、悬疑、古装与家庭题材，支持分类筛选与合集追剧。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.qiguoduanju.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "七果短剧在线观看需要注册账号吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "浏览剧集与预览热门内容不需要注册，收藏与播放历史等个性化功能可在登录后同步。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "短剧多久更新一次？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "热门新剧通常每日更新，完整剧集上线后会在列表页标注全集，方便一次看完。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "可以在手机上直接观看吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "页面已针对移动端优化，播放器支持竖屏与横屏切换，也支持倍速播放与清晰度选择。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何找到我感兴趣的题材？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在热播推荐区使用分类筛选或搜索框输入关键词，即可快速过滤出甜宠、逆袭、悬疑等对应内容。"
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
